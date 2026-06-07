@@ -22,7 +22,7 @@ export const projects = [
     description: "Cart interactions, micro-animations, and polished UX.",
     tags: ["React", "Framer Motion", "Tailwind"],
     status: "Planned",
-    link: "#",
+    link: "https://ade-ecommerce-product.netlify.app",
   },
   {
     id: 4,
