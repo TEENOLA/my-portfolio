@@ -31,6 +31,6 @@ export const projects = [
       "Quiz builder and progress tracker leveraging edtech domain knowledge.",
     tags: ["React", "Tailwind"],
     status: "Planned",
-    link: "#",
+    link: "https://ade-lms.netlify.app/",
   },
 ];
